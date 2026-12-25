@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Footer from "./components/layout/Footer";
 import NavBar from "./components/layout/NavBar";
+import PrototypeNotice from "./components/PrototypeNotice";
 import { PAGE_TITLES } from "./data/nav";
 import { PRIVACY_CONTENT, TERMS_CONTENT } from "./data/legal";
 import AboutPage from "./pages/AboutPage";
@@ -55,6 +56,7 @@ export default function App() {
       <NavBar current={page} navigate={navigate} />
       <main>{renderPage(page, serviceId, navigate)}</main>
       <Footer navigate={navigate} />
+      <PrototypeNotice />
     </div>
   );
 }
